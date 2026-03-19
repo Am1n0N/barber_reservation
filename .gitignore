@@ -1,0 +1,10 @@
+node_modules/
+client/node_modules/
+client/build/
+.wwebjs_auth/
+.wwebjs_cache/
+barber.db
+barber.db-shm
+barber.db-wal
+.env
+*.log
