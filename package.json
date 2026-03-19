@@ -1,0 +1,26 @@
+{
+  "name": "barber-club",
+  "version": "1.0.0",
+  "description": "Système de réservation + Bot WhatsApp — Barber Club Tunis",
+  "main": "server.js",
+  "scripts": {
+    "setup": "npm install && cd client && npm install",
+    "build": "cd client && npm run build",
+    "start": "node -r dotenv/config server.js",
+    "dev": "concurrently -n SERVER,REACT -c cyan,magenta \"nodemon -r dotenv/config server.js\" \"cd client && npm start\"",
+    "dev:server": "nodemon -r dotenv/config server.js",
+    "dev:client": "cd client && npm start"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.23.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.1.0"
+  }
+}
